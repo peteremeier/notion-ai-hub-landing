@@ -1,0 +1,73 @@
+/* Notion Color Palette */
+:root {
+  /* Notion Light Mode Colors */
+  --notion-white: #ffffff;
+  --notion-bg-sidebar: #f7f6f3;
+  --notion-text-primary: #37352f;
+  --notion-text-secondary: #787774;
+  --notion-text-tertiary: #9b9a97;
+  --notion-border: #e9e9e7;
+  --notion-hover: #efefee;
+  --notion-card-border: #e0e0e0;
+  --notion-input-border: #e5e5e5;
+  --notion-bg-overlay: rgba(255,255,255,0.6);
+  --notion-badge-bg: #e9e9e7;
+  --notion-filter-bg: #ffffff;
+  --notion-filter-border: #ddd;
+  --notion-filter-text: #666;
+
+  /* Kanban Column Colors */
+  --kanban-col-todo: #ebeced;
+  --kanban-col-progress: #fff2cc;
+  --kanban-col-done: #d4edda;
+  --kanban-col-blocked: #f8d7da;
+
+  /* Notion Font */
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, "Apple Color Emoji", Arial, sans-serif, "Segoe UI Emoji", "Segoe UI Symbol";
+}
+
+/* Notion Dark Mode Overrides */
+.dark-mode {
+  --notion-white: #191919;
+  --notion-bg-sidebar: #202020;
+  --notion-text-primary: #ffffffcf;
+  --notion-text-secondary: #ffffff9e;
+  --notion-text-tertiary: #ffffff5e;
+  --notion-border: #ffffff14;
+  --notion-hover: #ffffff0e;
+  --notion-card-border: #ffffff14;
+  --notion-input-border: #ffffff1a;
+  --notion-bg-overlay: rgba(0,0,0,0.3);
+  --notion-badge-bg: #ffffff14;
+  --notion-filter-bg: #252525;
+  --notion-filter-border: #ffffff1a;
+  --notion-filter-text: #ffffff9e;
+  --kanban-col-todo: #2a2a2c;
+  --kanban-col-progress: #332d1a;
+  --kanban-col-done: #1a2e22;
+  --kanban-col-blocked: #2e1a1c;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  height: 100%;
+}
+
+body {
+  min-height: 100vh;
+  background: var(--notion-white);
+  color: var(--notion-text-primary);
+}
+
+/* Remove any default dark mode behavior */
+@media (prefers-color-scheme: dark) {
+  body {
+    background: var(--notion-white);
+    color: var(--notion-text-primary);
+  }
+}
